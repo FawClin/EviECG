@@ -1,0 +1,1 @@
+PTB-XL, Wagner et al., PhysioNet, version 1.0.3, https://doi.org/10.13026/kfzx-aw45. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Selected records, original waveform files; educational display and labels adapted.
